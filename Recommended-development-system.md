@@ -25,7 +25,7 @@ These extensions reveal potential bugs, formatting errors, and typos. (There sho
 
 ## Browser
 
-- Development work is primarily done on Chromium (*Not Chromium itself, but any Chromium-based browser*). Occasionally a test will be done with Firefox.
+- Development work is primarily done on Chromium (*Not Chromium itself, but a Chromium-based browser*). Occasionally a test will be done with Firefox.
 - You can use the developer tools, but for things other than HTML/CSS/React/Redux inspections, it is recommended to use the VSCode debugger and React hot-reload.
 
 ### Extensions
@@ -34,7 +34,7 @@ These extensions reveal potential bugs, formatting errors, and typos. (There sho
 
 This extension allows you to inspect React components and edit their props/state. (You cannot manually edit component tree)
 
-**Note: Component names will become ambiguous if a production build is used.**
+**Note: Component names will become ambiguous if a production build is inspected.**
 
 ##### Component filters
 
@@ -42,7 +42,7 @@ You can simplify component tree and hide unnecessary components (e.g. DOM compon
 
 - `type` equals `host (e.g. <div>)`
 - `name` matches `^(Provider|ReactRedux\.Provider)`
-- `hoc`
+- `hoc` (_I have no idea what this means, but it removes some unnecessary items from component tree._)
 
 #### Redux developer tools.
 
