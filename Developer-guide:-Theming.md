@@ -1,5 +1,3 @@
-## Theming
-
 As you know, DIBgram and Telegram Desktop support themes. (DIBgram does not support _custom_ themes yet)
 
 To achieve theming, the CSS colors in the app need to change depending on the selected theme. The best solution for this is to use **CSS variables.**
