@@ -10,6 +10,8 @@ The recommended IDE is VSCode.
 
 ### Extensions
 
+VSCode will recommend you to install these extensions:
+
 - **ESLint (`dbaeumer.vscode-eslint`):** Shows you mistakes in the JS/TS code.
 - **Stylelint (`stylelint.vscode-stylelint`):** Shows you warnings for non-standard CSS and bad formatting
 - **Code spell checker (`streetsidesoftware.code-spell-checker`):** Shows code typos
