@@ -10,11 +10,13 @@ The recommended IDE is VSCode.
 
 ### Extensions
 
-- ESLint (`dbaeumer.vscode-eslint`)
-- Stylelint (`stylelint.vscode-stylelint`)
-- Code spell checker (`streetsidesoftware.code-spell-checker`)
+- **ESLint (`dbaeumer.vscode-eslint`):** Shows you mistakes in the JS/TS code.
+- **Stylelint (`stylelint.vscode-stylelint`):** Shows you warnings for non-standard CSS and bad formatting
+- **Code spell checker (`streetsidesoftware.code-spell-checker`):** Shows code typos
+- **SVG preview (`SimonSiefke.svg-preview`):** Makes it easier to edit icons
 
-These extensions reveal potential bugs, formatting errors, and typos. (There should be none of these problems when creating a Pull Request)
+> **Note: Pull requests with serious errors (e.g. cannot compile) won't be accepted.**  
+> **Note: Warnings will decrease the chance of the pull request from being accepted.**
 
 ### Debugging
 
